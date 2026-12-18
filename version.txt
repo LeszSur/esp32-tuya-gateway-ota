@@ -1,3 +1,3 @@
 1.0.0
-TEST
-TEST
+https://leszsur.github.io/esp32-tuya-gateway-ota/firmware.bin
+4F2227022FBA10330E7A72C5156AD9C866946A3E7409259FC95B6445BC9C85FC
